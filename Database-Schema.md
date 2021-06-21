@@ -1,1 +1,1 @@
-![GiftHunt database schema](https://dbdiagram.io/embed/60d0c8bd0c1ff875fcd5cfcc)
+![GiftHunt database schema](https://github.com/geoffyang/react-project/blob/main/backend/Wiki/GiftHunt.png?raw=true)
